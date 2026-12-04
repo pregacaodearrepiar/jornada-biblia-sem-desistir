@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jornada Bíblia Sem Desistir 2027</title>
+<meta name="description" content="Em 2027, você vai de Gênesis a Apocalipse com alguém do seu lado todos os dias. Inscrições de 14 a 31 de dezembro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#EEEBE5;--ink:#101010;--nude:#D4B89E;--nude-d:#9C785C;--ivory:#F1EEE8;--line:#d9d1c6;--grey:#8a857d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+img{display:block;max-width:100%}
+.wrap{max-width:680px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.dark{background:var(--ink);color:var(--ivory)}
+.kicker{font-weight:700;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--nude-d)}
+.dark .kicker{color:var(--nude)}
+h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.015em}
+h1{font-size:clamp(34px,9vw,58px)}
+h2{font-size:clamp(28px,7vw,42px);margin:10px 0 22px}
+p+p{margin-top:16px}
+.lead{font-size:19px}
+.verse{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:clamp(25px,6.4vw,34px);line-height:1.25}
+.ref{display:block;margin-top:12px;font-family:'Bricolage Grotesque';font-style:normal;font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--nude)}
+.btn{display:inline-block;background:var(--ink);color:var(--ivory);text-decoration:none;font-weight:800;font-size:16px;padding:18px 28px;border-radius:999px;text-align:center;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#2a2724}
+.btn.light{background:var(--nude);color:var(--ink)}
+.btn.light:hover{background:#e3cbb4}
+.btn-row{margin-top:30px}
+.btn-row .btn{width:100%;max-width:420px}
+.note{font-size:13.5px;margin-top:14px;opacity:.85}
+ul.clean{list-style:none}
+ul.clean li{position:relative;padding-left:30px;margin:14px 0}
+ul.clean li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:50%;background:var(--nude)}
+ul.clean li b{font-weight:800}
+.big{font-weight:800;font-size:clamp(24px,6vw,32px);line-height:1.15;margin:28px 0 16px}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--ivory);background:#0b0b0b;overflow:hidden;padding:0}
+.hero .bg{position:absolute;inset:0;background:url(luz.jpg) center 20%/cover;filter:grayscale(1)}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,16,16,.45) 0%,rgba(16,16,16,.55) 40%,rgba(16,16,16,.95) 78%,#101010 100%)}
+.hero .wrap{position:relative;padding-top:120px;padding-bottom:64px}
+.hero .logo{position:absolute;top:26px;left:50%;transform:translateX(-50%);width:44px;filter:invert(1)}
+.hero h1{margin:16px 0 20px}
+.hero .lead{color:#e6e1d9}
+.hero .kicker{color:var(--nude)}
+
+/* TIMELINE */
+.tl{margin:40px 0 8px;background:#fff8;border:1px solid var(--line);border-radius:18px;padding:26px 18px 18px}
+.tl svg{width:100%;height:auto;overflow:visible}
+
+/* WEEK */
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:30px 0 6px;text-align:center}
+.day .c{aspect-ratio:1;border-radius:50%;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;gap:1px;background:var(--paper)}
+.day .c svg{width:34%;height:auto}
+.day.sun .c{background:var(--nude);border-color:var(--nude)}
+.day.sun .c svg{width:52%}
+.day small{display:block;font-weight:700;font-size:11px;letter-spacing:.08em;margin-top:6px;text-transform:uppercase}
+.legend{display:grid;grid-template-columns:6fr 1fr;gap:6px;font-size:12.5px;font-weight:700;text-align:center;margin-bottom:28px}
+.legend span{border-top:2px solid var(--ink);padding-top:6px}
+.legend span.g{border-color:var(--nude);color:var(--nude-d)}
+
+/* PHONE / CHAT */
+.phone{width:300px;max-width:100%;margin:36px auto;border-radius:42px;background:#1c1b19;padding:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.screen{border-radius:32px;overflow:hidden;background:#e9e2d8}
+.chat-top{background:var(--ink);color:var(--ivory);padding:16px 16px 12px;display:flex;gap:10px;align-items:center}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--ivory);flex:none;display:flex;align-items:center;justify-content:center}
+.avatar img{width:28px}
+.chat-top b{display:block;font-size:14px;line-height:1.2}
+.chat-top span{font-size:11px;opacity:.7}
+.msgs{padding:14px 12px 18px;display:flex;flex-direction:column;gap:7px;font-size:13.5px;line-height:1.4;background:radial-gradient(#0000000a 1px,transparent 1px) 0 0/14px 14px}
+.adm{align-self:center;font-size:11px;background:#fff9;border-radius:8px;padding:5px 10px;text-align:center;color:#555;margin-bottom:4px}
+.b{color:#101010;background:#fff;border-radius:4px 14px 14px 14px;padding:8px 11px;max-width:88%;box-shadow:0 1px 1px #0001}
+.b time{display:block;text-align:right;font-size:10px;color:#999;margin-top:2px}
+.au{display:flex;align-items:center;gap:8px;padding:8px 10px}
+.au .pl{width:26px;height:26px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;flex:none}
+.au .pl::after{content:"";border-left:8px solid var(--ivory);border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+.au .wave{flex:1;height:22px;background:repeating-linear-gradient(90deg,var(--nude-d) 0 2px,transparent 2px 5px);-webkit-mask:linear-gradient(90deg,#000 0,#000 100%);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0 8h100v4H0z M5 4h6v12H5z M17 2h5v16h-5z M30 6h6v8h-6z M42 1h5v18h-5z M55 5h6v10h-6z M68 3h5v14h-5z M80 6h6v8h-6z M91 4h5v12h-5z'/%3E%3C/svg%3E") center/100% 100%;width:120px}
+.au .cap{font-size:11.5px;font-weight:700;white-space:nowrap;color:#101010;text-align:left;margin:0}
+.cut{color:#777}
+
+/* FLOW + MEMBERS */
+.flow{display:flex;flex-direction:column;align-items:center;gap:0;margin:34px 0 10px}
+.fbox{width:100%;max-width:320px;border:1.5px solid var(--ink);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:center;font-weight:700;background:var(--paper)}
+.fbox svg{width:26px;height:26px;flex:none}
+.fbox.end{background:var(--ink);color:var(--ivory)}
+.arrow{width:2px;height:28px;background:var(--nude-d);position:relative}
+.arrow::after{content:"";position:absolute;bottom:-2px;left:50%;transform:translateX(-50%);border-top:8px solid var(--nude-d);border-left:6px solid transparent;border-right:6px solid transparent}
+.members{max-width:420px;margin:14px auto 34px;background:#fff;border-radius:18px;box-shadow:0 20px 50px -25px rgba(0,0,0,.35);overflow:hidden;font-size:14.5px}
+.members .head{background:var(--ink);color:var(--ivory);padding:12px 16px;font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.members .head img{width:20px;filter:invert(1)}
+.mod{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-top:1px solid #eee7dd;font-weight:700}
+.mod em{font-style:normal;font-weight:500;color:var(--grey);font-size:13px}
+.mod.open{background:#f6f1ea}
+.lesson{display:flex;gap:10px;align-items:center;padding:9px 16px 9px 30px;border-top:1px solid #efe8de;font-weight:500;background:#fbf8f4;font-size:13.5px}
+.lesson i{width:22px;height:22px;border-radius:50%;background:var(--nude);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.lesson i::after{content:"";border-left:6px solid var(--ink);border-top:4px solid transparent;border-bottom:4px solid transparent;margin-left:2px}
+.dots{color:var(--grey);text-align:center;padding:4px 0 6px;background:#fbf8f4;letter-spacing:.3em}
+
+/* PHONES WALLPAPER */
+.trio{display:flex;justify-content:center;align-items:flex-end;margin:46px 0 10px;height:auto;padding-top:20px}
+.mini{width:min(30vw,150px);aspect-ratio:9/19.5;border-radius:24px;background:#1c1b19;padding:6px;box-shadow:0 24px 40px -18px rgba(0,0,0,.5);position:relative;flex:none}
+.mini .wp{width:100%;height:100%;border-radius:19px;overflow:hidden;position:relative;background:#222 center/cover;filter:grayscale(1)}
+.mini .wp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,16,16,.15) 40%,rgba(16,16,16,.85))}
+.mini .t{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:var(--ivory);z-index:2;padding:0 8px}
+.mini .t b{display:block;font-size:clamp(10px,2.8vw,13px);letter-spacing:.14em;text-transform:uppercase}
+.mini .t span{font-family:'Cormorant Garamond';font-style:italic;font-size:clamp(12px,3.4vw,15px);color:var(--nude)}
+.mini .clock{position:absolute;top:22px;left:0;right:0;text-align:center;color:var(--ivory);font-weight:700;font-size:clamp(20px,6vw,30px);z-index:2;letter-spacing:.02em}
+.prev{position:absolute;top:-10px;right:-8px;z-index:3;background:var(--nude);color:var(--ink);font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:999px;box-shadow:0 4px 10px #0003}
+.m1{transform:rotate(-7deg) translate(10px,8px)}
+.m2{transform:translateY(-14px);z-index:2}
+.m3{transform:rotate(7deg) translate(-10px,8px)}
+.cap{text-align:center;font-size:13px;color:var(--grey);margin-bottom:10px}
+
+/* OFFER */
+.offer{background:var(--ink);color:var(--ivory);border-radius:26px;padding:40px 26px;text-align:center;position:relative;overflow:hidden}
+.offer::before{content:"";position:absolute;inset:0;background:url(novajer.jpg) center/cover;opacity:.12;filter:grayscale(1)}
+.offer>*{position:relative}
+.offer h2{font-size:clamp(24px,6vw,32px);margin:14px 0 10px}
+.price{font-weight:800;font-size:64px;line-height:1;margin:22px 0 6px;color:var(--nude)}
+.price small{font-size:26px;vertical-align:.9em;margin-right:4px}
+.offer .btn{width:100%;max-width:420px}
+.seal{display:flex;gap:18px;align-items:center;margin-top:34px;padding:24px;border:1.5px solid var(--nude);border-radius:20px}
+.seal .s{width:86px;height:86px;border-radius:50%;border:2px dashed var(--nude-d);flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.seal .s b{font-size:30px;font-weight:800}
+.seal .s span{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--nude-d)}
+.seal p{font-size:15.5px}
+
+/* FAQ */
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--nude-d);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:10px;font-size:16px}
+
+/* CLOSE */
+.close{position:relative;color:var(--ivory);background:#0b0b0b;overflow:hidden;text-align:center;padding:110px 0}
+.close .bg{position:absolute;inset:0;background:url(novajer.jpg) center/cover;filter:grayscale(1)}
+.close .bg::after{content:"";position:absolute;inset:0;background:rgba(16,16,16,.78)}
+.close .wrap{position:relative}
+.close .big{margin-top:0}
+footer{padding:36px 0 40px;font-size:12.5px;color:var(--grey);text-align:center;line-height:1.7}
+
+/* STICKY */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(238,235,229,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.sticky .btn{display:block;width:100%;padding:15px}
+
+
+/* v2: imagens e blocos curtos */
+.fig{position:relative;border-radius:22px;overflow:hidden;margin:34px 0;background:#222}
+.fig img{width:100%;height:auto;filter:grayscale(1)}
+.fig figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 20px;background:linear-gradient(180deg,transparent,rgba(16,16,16,.92));color:var(--ivory)}
+.fig figcaption .big{margin:0;color:var(--ivory)}
+.credit{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--nude);margin-top:10px;font-weight:700}
+.fig.tall img{aspect-ratio:4/5;object-fit:cover}
+.fig.wide img{aspect-ratio:4/3;object-fit:cover}
+.lines p{font-size:19px;line-height:1.45;margin:0;padding:14px 0;border-bottom:1px solid var(--line)}
+.lines p:last-child{border-bottom:0}
+.steps{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:26px 0 8px}
+.steps span{border-radius:999px;padding:9px 14px;font-weight:700;font-size:15px;background:#fff;border:1px solid var(--line)}
+.steps span:nth-child(3){background:#e3d9cd}
+.steps span:nth-child(5){background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.steps i{font-style:normal;color:var(--nude-d);font-weight:800}
+.pair{display:grid;gap:12px;margin-top:26px}
+.pair div{border:1.5px solid var(--nude);border-radius:18px;padding:20px 20px 20px 62px;position:relative;font-weight:700;font-size:18px;line-height:1.35}
+.pair svg{position:absolute;left:20px;top:20px;width:28px;height:28px}
+.cards{display:grid;gap:14px;margin-top:28px}
+.card{background:#fff;border-radius:20px;padding:22px 22px 22px;box-shadow:0 10px 30px -22px rgba(0,0,0,.35);display:grid;grid-template-columns:48px 1fr;gap:4px 16px;align-items:start}
+.card .ic{grid-row:span 2;width:48px;height:48px;border-radius:14px;background:var(--paper);display:flex;align-items:center;justify-content:center}
+.card .ic svg{width:26px;height:26px}
+.card h3{font-size:17px;font-weight:800;line-height:1.25}
+.card p{font-size:15.5px;line-height:1.5;margin:0}
+.dark .card{background:#1d1c1a;box-shadow:none;border:1px solid #2e2c29}
+.dark .card .ic{background:#2b2926}
+.dark .card p{color:#d9d3ca}
+.get{display:grid;gap:12px;margin-top:26px}
+.get div{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:center;background:#1d1c1a;border:1px solid #2e2c29;border-radius:16px;padding:14px 16px;font-size:15.5px;line-height:1.45;color:#e4ded5}
+.get .ic{width:42px;height:42px;border-radius:12px;background:var(--nude);display:flex;align-items:center;justify-content:center}
+.get .ic svg{width:22px;height:22px}
+.who{display:grid;gap:10px;margin-top:22px}
+.who div{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:16px;padding:16px 18px;font-size:16.5px;line-height:1.45}
+.who svg{width:24px;height:24px;flex:none;margin-top:1px}
+.grpbg{position:relative;overflow:hidden}
+.grpbg::before{content:"";position:absolute;inset:0;background:url(sermao.jpg) center/cover;filter:grayscale(1);opacity:.16}
+.grpbg .wrap{position:relative}
+@media (min-width:700px){.cards,.get{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr 1fr}}
+
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  section{padding:100px 0}
+  .flow{flex-direction:row;justify-content:center}
+  .fbox{max-width:220px;flex-direction:column;text-align:center}
+  .arrow{width:36px;height:2px}
+  .arrow::after{bottom:auto;top:50%;left:auto;right:-2px;transform:translateY(-50%);border:none;border-left:8px solid var(--nude-d);border-top:6px solid transparent;border-bottom:6px solid transparent}
+  .mini{width:180px}
+}
+
+</style>
+</head>
+<body>
+
+<!-- TOPO -->
+<header class="hero">
+  <div class="bg" role="img" aria-label="Gravura de Gustave Doré: a criação da luz"></div>
+  <img class="logo" src="logo.png" alt="Pregação de Arrepiar">
+  <div class="wrap">
+    <div class="kicker">Jornada 2027 · Bíblia Sem Desistir</div>
+    <h1>Por que tanta gente começa a Bíblia em janeiro e para em fevereiro?</h1>
+    <p class="lead">E quase sempre no mesmo lugar. Em 2027, você vai de Gênesis a Apocalipse com alguém do seu lado todos os dias.</p>
+    <div class="btn-row"><a class="btn light" href="https://pay.hotmart.com/Q108587966Y">Quero ler a Bíblia inteira em 2027</a></div>
+    <p class="note">Inscrições de 14 a 31 de dezembro · A Jornada começa em 1º de janeiro</p>
+  </div>
+</header>
+
+<!-- O PROBLEMA -->
+<section>
+  <div class="wrap">
+    <h2>Você já tentou.</h2>
+    <div class="lines">
+      <p>Comprou um plano, baixou um aplicativo, prometeu que este ano seria diferente.</p>
+      <p>Os primeiros dias foram fáceis: a criação, Abraão, José do Egito.</p>
+      <p>Aí vieram as leis, as medidas do tabernáculo, as listas de nomes.</p>
+    </div>
+    <div class="steps" aria-label="Um dia ficou para trás, depois três, depois uma semana."><span>Um dia ficou para trás</span><i>→</i><span>depois três</span><i>→</i><span>depois uma semana</span></div>
+    <figure class="fig tall">
+      <img src="elias.jpg" alt="Gravura de Gustave Doré: Elias, cansado, deitado no deserto" loading="lazy">
+      <figcaption><p class="big">E a Bíblia voltou para a estante.</p><span class="credit">Gustave Doré · Elias no deserto</span></figcaption>
+    </figure>
+    <figure class="fig wide">
+      <img src="emaus.jpg" alt="Gravura de Gustave Doré: três homens caminhando juntos na estrada de Emaús" loading="lazy">
+      <figcaption><p class="big">Não foi falta de fé. Foi falta de companhia.</p><span class="credit">Gustave Doré · O caminho de Emaús</span></figcaption>
+    </figure>
+    <p class="lead">Ler sozinha, ler sozinho, sem ninguém para explicar o trecho difícil e sem ninguém para lembrar no dia seguinte, é a forma mais comum de desistir.</p>
+
+    <div class="tl" aria-label="Linha do tempo: lendo sozinho para em fevereiro; na Jornada segue até dezembro, em Apocalipse 22">
+      <svg viewBox="0 0 340 150" font-family="Bricolage Grotesque, sans-serif">
+        <g font-size="9.5" font-weight="700" fill="#8a857d" text-anchor="middle">
+          <text x="14" y="146">JAN</text><text x="42" y="146">FEV</text><text x="70" y="146">MAR</text><text x="98" y="146">ABR</text><text x="126" y="146">MAI</text><text x="154" y="146">JUN</text><text x="182" y="146">JUL</text><text x="210" y="146">AGO</text><text x="238" y="146">SET</text><text x="266" y="146">OUT</text><text x="294" y="146">NOV</text><text x="322" y="146">DEZ</text>
+        </g>
+        <line x1="14" y1="130" x2="322" y2="130" stroke="#d9d1c6" stroke-width="1"/>
+        <!-- sozinho -->
+        <text x="14" y="34" font-size="12" font-weight="700" fill="#8a857d">lendo sozinho</text>
+        <line x1="14" y1="48" x2="50" y2="48" stroke="#b9b3aa" stroke-width="5" stroke-linecap="round"/>
+        <line x1="50" y1="48" x2="322" y2="48" stroke="#d9d1c6" stroke-width="1.5" stroke-dasharray="2 5"/>
+        <g stroke="#101010" stroke-width="2.6" stroke-linecap="round"><line x1="54" y1="40" x2="66" y2="56"/><line x1="66" y1="40" x2="54" y2="56"/></g>
+        <!-- jornada -->
+        <text x="14" y="86" font-size="12" font-weight="700" fill="#9C785C">na Jornada</text>
+        <line x1="14" y1="100" x2="316" y2="100" stroke="#D4B89E" stroke-width="5" stroke-linecap="round"/>
+        <g fill="#D4B89E"><circle cx="70" cy="100" r="3.5" fill="#EEEBE5" stroke="#D4B89E" stroke-width="2"/><circle cx="154" cy="100" r="3.5" fill="#EEEBE5" stroke="#D4B89E" stroke-width="2"/><circle cx="238" cy="100" r="3.5" fill="#EEEBE5" stroke="#D4B89E" stroke-width="2"/></g>
+        <circle cx="322" cy="100" r="7" fill="#9C785C"/>
+        <path d="M318.5 100.2l2.5 2.5 4.5-5" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <text x="322" y="84" font-size="12" font-weight="800" fill="#101010" text-anchor="end">Apocalipse 22</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- A VIRADA -->
+<section class="dark">
+  <div class="wrap">
+    <figure class="fig wide" style="margin-top:0">
+      <img src="esdras.jpg" alt="Gravura de Gustave Doré: Esdras lê a Lei para o povo" loading="lazy">
+      <figcaption><span class="credit">Gustave Doré · Esdras lê a Lei para o povo</span></figcaption>
+    </figure>
+    <p class="verse">“Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.”<span class="ref">Salmo 119:105</span></p>
+    <p class="big" style="margin-top:40px">A Jornada Bíblia Sem Desistir foi feita para quem recomeça.</p>
+    <p class="lead">Você não lê sozinha nem sozinho: todos os dias chegam até você os áudios da leitura do dia e uma síntese escrita que explica o que você acabou de ler.</p>
+    <div class="pair">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#D4B89E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg>Quando o texto fica difícil, você entende.</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#D4B89E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 010 10h-3"/></svg>Quando atrasa, tem um caminho para voltar.</div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section>
+  <div class="wrap">
+    <div class="kicker">Como funciona</div>
+    <h2>Do jeito mais simples possível.</h2>
+    <div class="week" aria-label="De segunda a sábado: leitura do dia. Domingo: Dia da Graça.">
+      <!-- ícones fone + livro -->
+      <div class="day"><div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></div><small>Seg</small></div>
+      <div class="day"><div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></div><small>Ter</small></div>
+      <div class="day"><div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></div><small>Qua</small></div>
+      <div class="day"><div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></div><small>Qui</small></div>
+      <div class="day"><div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></div><small>Sex</small></div>
+      <div class="day"><div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></div><small>Sáb</small></div>
+      <div class="day sun"><div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><small>Dom</small></div>
+    </div>
+    <div class="legend"><span>leitura do dia</span><span class="g">Dia da Graça</span></div>
+
+    <div class="cards">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></div><h3>De segunda a sábado</h3><p>A leitura do dia chega no grupo exclusivo do WhatsApp. É um áudio para cada capítulo, de 3 a 4 capítulos por dia, cerca de 15 a 20 minutos no total. Dá para ouvir no ônibus, cozinhando ou antes de dormir.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div><h3>Síntese escrita do dia</h3><p>Logo depois dos áudios vem um resumo curto do que você leu, com o contexto, os personagens e o que aquele trecho ensina.</p></div>
+      <div class="card"><div class="ic" style="background:#D4B89E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><h3>Domingo é o Dia da Graça</h3><p>Sem leitura nova. É o dia de colocar em dia o que ficou para trás, revisar a semana e descansar.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></div><h3>Livro por livro, na ordem da sua Bíblia</h3><p>De Gênesis 1 a Apocalipse 22. Sem pular de um lugar para outro. Você abre onde parou ontem e segue em frente.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO É O GRUPO -->
+<section class="dark grpbg">
+  <div class="wrap">
+    <div class="kicker">Como é o grupo</div>
+    <div class="phone" aria-label="Exemplo ilustrativo do grupo da Jornada">
+      <div class="screen">
+        <div class="chat-top"><div class="avatar"><img src="logo.png" alt=""></div><div><b>Jornada Bíblia Sem Desistir</b><span>Somente administradores podem enviar mensagens</span></div></div>
+        <div class="msgs">
+          <div class="b">Bom dia! Leitura de hoje: Gênesis 1–4 📖<time>06:00</time></div>
+          <div class="b au"><span class="pl"></span><span class="wave"></span><span class="cap">Gênesis 1</span></div>
+          <div class="b au"><span class="pl"></span><span class="wave"></span><span class="cap">Gênesis 2</span></div>
+          <div class="b au"><span class="pl"></span><span class="wave"></span><span class="cap">Gênesis 3</span></div>
+          <div class="b au"><span class="pl"></span><span class="wave"></span><span class="cap">Gênesis 4</span></div>
+          <div class="b"><b>Síntese do dia:</b> no princípio, Deus cria tudo pela Palavra e chama de bom. O ser humano recebe o fôlego de vida, e logo vem a primeira escolha<span class="cut">...</span><time>06:02</time></div>
+          <div class="b">Amanhã: Gênesis 5–8.<time>06:02</time></div>
+        </div>
+      </div>
+    </div>
+    <p class="big">Um grupo para ler, não para conversar.</p>
+    <p class="lead">Só a equipe envia mensagens, então a leitura do dia nunca se perde no meio de outros assuntos.</p>
+    <div class="steps" style="margin-top:22px"><span style="background:#1d1c1a;color:#F1EEE8;border-color:#2e2c29">Você abre</span><i>→</i><span style="background:#1d1c1a;color:#F1EEE8;border-color:#2e2c29">ouve</span><i>→</i><span style="background:#2b2926;color:#F1EEE8;border-color:#2e2c29">lê a síntese</span><i>→</i><span style="background:#D4B89E;color:#101010;border-color:#D4B89E">e marca o dia no seu plano</span></div>
+  </div>
+</section>
+
+<!-- ÁREA DE MEMBROS -->
+<section>
+  <div class="wrap">
+    <div class="kicker">Como é a área de membros</div>
+    <div class="flow">
+      <div class="fbox"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>Você se inscreve</div>
+      <div class="arrow"></div>
+      <div class="fbox"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Recebe o acesso por e-mail</div>
+      <div class="arrow"></div>
+      <div class="fbox end"><svg viewBox="0 0 24 24" fill="none" stroke="#D4B89E" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16"/></svg>Área de membros</div>
+    </div>
+    <div class="members" aria-label="Exemplo da lista de módulos da área de membros">
+      <div class="head"><img src="logo.png" alt="">Jornada 2027</div>
+      <div class="mod">Comece aqui <em>›</em></div>
+      <div class="mod open">Janeiro <em>⌄</em></div>
+      <div class="lesson"><i></i>01/01 · Gênesis 1–4</div>
+      <div class="lesson"><i></i>02/01 · Gênesis 5–8</div>
+      <div class="dots">···</div>
+      <div class="mod">Fevereiro <em>›</em></div>
+      <div class="mod">Março <em>›</em></div>
+      <div class="mod" style="justify-content:center;color:var(--grey)">···</div>
+      <div class="mod">Dezembro <em>›</em></div>
+      <div class="mod">Suporte <em>›</em></div>
+    </div>
+    <p class="big">Perdeu uma mensagem no grupo? Está tudo lá.</p>
+    <p class="lead">Cada mês tem o seu módulo, com os áudios de cada capítulo, as sínteses escritas, o vídeo de cada livro e o papel de parede do mês.</p>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ RECEBE -->
+<section class="dark">
+  <div class="wrap">
+    <div class="kicker">O que você recebe</div>
+    <div class="get">
+      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></span><span>Um áudio para cada capítulo da Bíblia, de Gênesis a Apocalipse, entregues dia a dia ao longo do ano.</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span>Síntese escrita de cada leitura, no grupo e na área de membros, para entender o contexto e o que aquele trecho ensina.</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2 2 4-4"/></svg></span><span>Plano de leitura 2027 em PDF: um mês por página, com caixinhas para marcar cada dia lido.</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></span><span>Um vídeo de apresentação de cada livro da Bíblia: quem escreveu, para quem, quando e o que esperar antes de começar.</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></span><span>12 papéis de parede para o celular, um por mês, com gravuras clássicas e um versículo para acompanhar você.</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg></span><span>Plano de resgate para quem atrasar: como voltar ao ritmo sem tentar ler tudo de uma vez.</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg></span><span>Grupo exclusivo no WhatsApp, só para participantes, sem conversa paralela e sem spam.</span></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#101010" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>Formulário mensal de dúvidas e suporte por e-mail, para as perguntas que aparecem no caminho.</span></div>
+    </div>
+    <div class="trio">
+      <div class="mini m1"><span class="prev">Prévia</span><div class="wp" style="background-image:url(wp-luz.jpg)"></div><div class="clock">06:00</div><div class="t"><b>Janeiro</b><span>Gênesis 1:3</span></div></div>
+      <div class="mini m2"><span class="prev">Prévia</span><div class="wp" style="background-image:url(wp-sinai.jpg)"></div><div class="clock">06:00</div><div class="t"><b>Fevereiro</b><span>Êxodo 20</span></div></div>
+      <div class="mini m3"><span class="prev">Prévia</span><div class="wp" style="background-image:url(wp-novajer.jpg)"></div><div class="clock">06:00</div><div class="t"><b>Dezembro</b><span>Apocalipse 21:5</span></div></div>
+    </div>
+    <p class="cap">Os papéis de parede finais podem variar</p>
+    <div class="btn-row" style="text-align:center"><a class="btn light" href="https://pay.hotmart.com/Q108587966Y">Quero minha vaga na Jornada</a></div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section>
+  <div class="wrap">
+    <div class="kicker">Para quem é</div>
+    <figure class="fig wide">
+      <img src="prodigo.jpg" alt="Gravura de Gustave Doré: a volta do filho pródigo" loading="lazy">
+      <figcaption><span class="credit">Gustave Doré · A volta do filho pródigo</span></figcaption>
+    </figure>
+    <h2>A Jornada é para você que:</h2>
+    <div class="who">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#D4B89E" stroke="none"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#101010"/></svg><span>nunca leu a Bíblia inteira e quer fazer isso pela primeira vez;</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#D4B89E" stroke="none"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#101010"/></svg><span>já começou várias vezes e parou no meio;</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#D4B89E" stroke="none"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#101010"/></svg><span>tem pouco tempo e precisa de um ritmo que caiba na rotina;</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#D4B89E" stroke="none"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#101010"/></svg><span>quer entender o que lê, e não só cumprir uma meta;</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" fill="#D4B89E" stroke="none"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#101010"/></svg><span>quer constância, mas não quer carregar isso sozinha ou sozinho.</span></div>
+    </div>
+    <p style="margin-top:26px">Não importa a sua igreja ou se você está sem igreja agora. A Jornada é um caminho de leitura da Palavra, aberto a todos.</p>
+  </div>
+</section>
+
+<!-- QUEM CONDUZ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div style="border-top:1px solid var(--line);padding-top:60px;display:flex;flex-direction:column;align-items:flex-start;gap:18px">
+      <img src="logo.png" alt="Pregação de Arrepiar" style="width:64px">
+      <div class="kicker">Quem conduz</div>
+      <p class="lead">A Jornada é conduzida pelo Pregação de Arrepiar, o perfil que mostra os detalhes da Bíblia que quase ninguém percebe e que fazem tudo ganhar outro sentido. O mesmo olhar que você conhece dos vídeos agora acompanha você em cada capítulo, do primeiro versículo ao último.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta" style="padding-top:20px">
+  <div class="wrap">
+    <div class="offer">
+      <div class="kicker">Jornada Bíblia Sem Desistir 2027</div>
+      <h2>Um ano inteiro de leitura guiada, de 1º de janeiro a 31 de dezembro.</h2>
+      <div class="price"><small>R$</small>97</div>
+      <div class="btn-row"><a class="btn light" href="https://pay.hotmart.com/Q108587966Y">Quero participar da Jornada</a></div>
+      <p class="note">Inscrições abertas só de 14 a 31 de dezembro de 2026.</p>
+    </div>
+    <div class="seal">
+      <div class="s"><b>7</b><span>dias</span></div>
+      <p><b>Garantia de 7 dias.</b> Entre, conheça a área de membros e o grupo. Se não for para você, é só pedir o reembolso dentro do prazo, pela própria Hotmart, e você recebe 100% do valor de volta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="kicker">Perguntas frequentes</div>
+    <h2>Antes de começar</h2>
+    <details><summary>Quando começa?</summary><p>Em 1º de janeiro de 2027. Assim que você se inscreve, já recebe acesso à área de membros, com o plano de leitura e o link do grupo.</p></details>
+    <details><summary>Qual versão da Bíblia vocês usam nos áudios?</summary><p>A Bíblia Livre (BLIVRE), uma tradução em português feita a partir dos textos originais e liberada para uso livre. A linguagem é próxima da Almeida, que muita gente já conhece. Você pode acompanhar em qualquer outra tradução que tiver em casa (NVI, NVT, ARA, ARC, NTLH ou outra): os livros e capítulos são os mesmos, só muda a forma de dizer.</p></details>
+    <details><summary>E se eu atrasar?</summary><p>Acontece com todo mundo, e está previsto. Os domingos existem para colocar a leitura em dia, e o plano de resgate mostra como voltar ao ritmo sem desanimar.</p></details>
+    <details><summary>Quanto tempo por dia?</summary><p>Cerca de 15 a 20 minutos de áudio, de segunda a sábado, mais alguns minutos para a síntese.</p></details>
+    <details><summary>Posso só ouvir, sem ler?</summary><p>Pode. Os áudios trazem a leitura completa de cada capítulo. Quem quiser pode acompanhar com a Bíblia aberta.</p></details>
+    <details><summary>O grupo do WhatsApp é de conversa?</summary><p>Não. Só a equipe envia mensagens, para que a leitura do dia não se perca no meio de outros assuntos. Dúvidas vão pelo formulário mensal ou pelo e-mail.</p></details>
+    <details><summary>Até quando tenho acesso?</summary><p>Até 31 de dezembro de 2027.</p></details>
+    <details><summary>Como entro em contato?</summary><p>Pelo e-mail <a href="mailto:pregacaodearrepiar@gmail.com" style="color:inherit">pregacaodearrepiar@gmail.com</a>.</p></details>
+  </div>
+</section>
+
+<!-- FECHAMENTO -->
+<section class="close">
+  <div class="bg" role="img" aria-label="Gravura de Gustave Doré: a Nova Jerusalém"></div>
+  <div class="wrap">
+    <p class="big">Daqui a um ano, você pode estar exatamente onde está hoje, ou pode ter lido a Bíblia inteira pela primeira vez na vida.</p>
+    <p class="verse" style="margin-top:34px">“Combati o bom combate, acabei a carreira, guardei a fé.”<span class="ref">2 Timóteo 4:7</span></p>
+    <div class="btn-row"><a class="btn light" href="https://pay.hotmart.com/Q108587966Y">Começar a Jornada em 2027</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Jornada Bíblia Sem Desistir 2027 · @PregaçãoDeArrepiar · Produto digital entregue pela Hotmart · Texto bíblico dos áudios: Bíblia Livre (BLIVRE), licença CC BY 3.0 BR · Gravuras de Gustave Doré (domínio público).</div>
+</footer>
+
+<div class="sticky"><a class="btn" href="https://pay.hotmart.com/Q108587966Y">Quero participar</a></div>
+</body>
+</html>
